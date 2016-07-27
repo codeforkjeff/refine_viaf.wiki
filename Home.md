@@ -1,0 +1,17 @@
+# refine_viaf out in the world
+
+Library Carpentry. (2016, June). [Advanced OpenRefine functions.](https://data-lessons.github.io/library-openrefine/05-advance-functions/) In [OpenRefine Lessons for Librarians](http://data-lessons.github.io/library-openrefine/).
+
+Morgan, E. L. (2016, Jun 3). [Achieving perfection [Web log post].](http://infomotions.com/blog/2016/06/levenshtein/)
+
+Morgan, E. L. (2016, May 27). [VIAF Finder [Web log post].](http://infomotions.com/blog/2016/05/viaf-finder/)
+
+Williams, E. (2016, February 29). [Controlling all the names with OpenRefine [Web log post].](http://www.elliotdwilliams.com/controlling-all-the-names/)
+
+Gutiérrez De la Torre, S. (2016). [New Maps for the Lettered City: a Data Visualization Exploration of 19th Century Salons in Mexico](http://dh2016.adho.org/abstracts/169). In Digital Humanities 2016: Conference Abstracts. Jagiellonian University & Pedagogical University, Kraków, pp. 537-542.
+
+Harlow, C. (2015, October 15). [Data Munging Tools in Preparation for RDF: Catmandu and LODRefine](http://journal.code4lib.org/articles/11013). Code4Lib Journal, 30.
+
+jean_bauer. (2015, July 14). [VIAF resolver for OpenRefine refine.codefork.com = Best. Metadata Day. Ever.](https://twitter.com/jean_bauer/status/620963773520707584)
+
+
