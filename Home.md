@@ -2,7 +2,7 @@
 
 Library Carpentry. (2016, June). [Advanced OpenRefine functions.](https://data-lessons.github.io/library-openrefine/05-advance-functions/) In [OpenRefine Lessons for Librarians](http://data-lessons.github.io/library-openrefine/).
 
-Courtin, A., Mounier, P., & da Silva, A. (2016, June 9). [OpenRefine: traitement de données en masse [slides].(http://fr.slideshare.net/invisu/openrefine-traitement-de-donnes-en-masse) Workshop at Ateliers Les TIC et l'Art, Institut national d'histoire de l'art.
+Courtin, A., Mounier, P., & da Silva, A. (2016, June 9). [OpenRefine: traitement de données en masse [slides].](http://fr.slideshare.net/invisu/openrefine-traitement-de-donnes-en-masse) Workshop at Ateliers Les TIC et l'Art, Institut national d'histoire de l'art.
 
 Morgan, E. L. (2016, June 3). [Achieving perfection [Web log post].](http://infomotions.com/blog/2016/06/levenshtein/)
 
