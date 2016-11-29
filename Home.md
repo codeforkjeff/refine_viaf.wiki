@@ -14,6 +14,6 @@ Gutiérrez De la Torre, S. (2016). [New Maps for the Lettered City: a Data Visua
 
 Harlow, C. (2015, October 15). [Data Munging Tools in Preparation for RDF: Catmandu and LODRefine](http://journal.code4lib.org/articles/11013). Code4Lib Journal, 30.
 
+Senan, Kiryakos (2015, August 31). [Model for Aggregating Manga Metadata Across Institutions: Improving the Granularity of Manga Bibliographic Data on the Semantic Web (Thesis)](http://hdl.handle.net/2241/00143677). Retrieved from University of Tsukuba Repository. (No. 34317)
+
 jean_bauer. (2015, July 14). [VIAF resolver for OpenRefine refine.codefork.com = Best. Metadata Day. Ever.](https://twitter.com/jean_bauer/status/620963773520707584)
-
-
